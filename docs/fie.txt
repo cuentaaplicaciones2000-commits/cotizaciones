@@ -2,5 +2,5 @@ banco=Banco FIE
 compra=10.90
 venta=12.25
 oficial=11.90
-actualizado=2026-11-28 21:12:45 (hora Bolivia)
+actualizado=2026-11-29 05:20:48 (hora Bolivia)
 origen=automatico
