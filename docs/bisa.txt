@@ -1,5 +1,5 @@
 banco=Banco BISA
 compra=11.20
 venta=12.13
-actualizado=2026-11-29 14:09:22 (hora Bolivia)
+actualizado=2026-11-29 20:40:21 (hora Bolivia)
 origen=automatico
