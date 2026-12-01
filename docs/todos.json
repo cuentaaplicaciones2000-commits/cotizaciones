@@ -1,14 +1,14 @@
 {
   "bancomunidad": {
-    "actualizado": "2026-11-30 19:18:32 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:08:30 (hora Bolivia)",
     "banco": "Bancomunidad",
-    "compra": "11.50",
-    "oficial": "11.90",
+    "compra": "11.51",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.15"
+    "venta": "12.16"
   },
   "bancosol": {
-    "actualizado": "2026-11-30 19:15:48 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:05:41 (hora Bolivia)",
     "banco": "BancoSol",
     "compra": "10.71",
     "oficial": "11.90",
@@ -16,17 +16,17 @@
     "venta": "12.15"
   },
   "bcb": {
-    "actualizado": "2026-11-30 19:15:10 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:05:03 (hora Bolivia)",
     "banco": "Banco Central de Bolivia",
-    "oficial": "11.90",
+    "oficial": "11.91",
     "origen": "automatico"
   },
   "bcp": {
-    "actualizado": "2026-11-30 19:15:19 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:05:11 (hora Bolivia)",
     "banco": "Banco de Crédito (BCP)",
-    "compra": "11.40",
+    "compra": "11.41",
     "origen": "automatico",
-    "venta": "12.20"
+    "venta": "12.21"
   },
   "bisa": {
     "actualizado": "2026-11-30 19:15:37 (hora Bolivia)",
@@ -36,57 +36,57 @@
     "venta": "12.13"
   },
   "bmsc": {
-    "actualizado": "2026-11-30 19:15:35 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:05:27 (hora Bolivia)",
     "banco": "Banco Mercantil Santa Cruz",
-    "compra": "10.80",
-    "oficial": "11.90",
+    "compra": "10.81",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.20"
+    "venta": "12.21"
   },
   "bnb": {
-    "actualizado": "2026-11-30 19:15:27 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:05:19 (hora Bolivia)",
     "banco": "Banco Nacional de Bolivia",
-    "compra": "11.20",
-    "oficial": "11.90",
+    "compra": "11.21",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.20"
+    "venta": "12.21"
   },
   "ecofuturo": {
-    "actualizado": "2026-11-30 19:18:21 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:08:18 (hora Bolivia)",
     "banco": "Banco Ecofuturo",
-    "compra": "10.90",
-    "oficial": "11.90",
+    "compra": "10.91",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.30"
+    "venta": "12.31"
   },
   "economico": {
-    "actualizado": "2026-11-30 19:15:47 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:05:41 (hora Bolivia)",
     "banco": "Banco Económico",
-    "compra": "10.90",
-    "oficial": "11.90",
+    "compra": "10.91",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.20"
+    "venta": "12.21"
   },
   "fie": {
-    "actualizado": "2026-11-30 19:18:30 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:08:27 (hora Bolivia)",
     "banco": "Banco FIE",
-    "compra": "10.90",
-    "oficial": "11.90",
+    "compra": "10.91",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.25"
+    "venta": "12.26"
   },
   "fortaleza": {
-    "actualizado": "2026-11-30 19:18:02 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:07:56 (hora Bolivia)",
     "banco": "Banco Fortaleza",
-    "compra": "11.60",
-    "oficial": "11.90",
+    "compra": "11.61",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.20"
+    "venta": "12.21"
   },
   "ganadero": {
-    "actualizado": "2026-11-30 19:15:41 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:05:35 (hora Bolivia)",
     "banco": "Banco Ganadero",
-    "compra": "10.50",
+    "compra": "10.80",
     "origen": "automatico"
   },
   "prodem": {
@@ -98,7 +98,7 @@
     "venta": "11.98"
   },
   "union": {
-    "actualizado": "2026-11-30 19:15:28 (hora Bolivia)",
+    "actualizado": "2026-12-01 08:05:20 (hora Bolivia)",
     "banco": "Banco Unión",
     "compra": "10.90",
     "origen": "automatico"
