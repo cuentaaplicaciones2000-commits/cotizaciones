@@ -251,3 +251,4 @@
 {"banco_id": "union", "banco": "Banco Unión", "consultado": "2026-12-01T08:05:20-04:00", "origen": "automatico", "compra": "10.90", "venta": null, "oficial": null}
 {"banco_id": "union", "banco": "Banco Unión", "consultado": "2026-12-02T07:12:03-04:00", "origen": "automatico", "compra": "10.91", "venta": null, "oficial": null}
 {"banco_id": "union", "banco": "Banco Unión", "consultado": "2026-12-03T09:45:38-04:00", "origen": "automatico", "compra": "10.96", "venta": null, "oficial": null}
+{"banco_id": "union", "banco": "Banco Unión", "consultado": "2026-12-04T04:30:32-04:00", "origen": "automatico", "compra": "11.03", "venta": null, "oficial": null}
