@@ -1,5 +1,5 @@
 banco=Banco de Crédito (BCP)
-compra=11.57
-venta=12.37
-actualizado=2026-12-04 20:06:11 (hora Bolivia)
+compra=11.59
+venta=12.39
+actualizado=2026-12-05 04:18:23 (hora Bolivia)
 origen=automatico
