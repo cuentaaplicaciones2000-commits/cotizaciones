@@ -269,3 +269,4 @@
 {"banco_id": "bcp", "banco": "Banco de Crédito (BCP)", "consultado": "2026-12-10T00:59:06-04:00", "origen": "automatico", "compra": "11.55", "venta": "12.35", "oficial": null}
 {"banco_id": "bcp", "banco": "Banco de Crédito (BCP)", "consultado": "2026-12-10T16:45:22-04:00", "origen": "automatico", "compra": "11.55", "venta": "12.35", "oficial": null}
 {"banco_id": "bcp", "banco": "Banco de Crédito (BCP)", "consultado": "2026-12-11T06:50:49-04:00", "origen": "automatico", "compra": "11.50", "venta": "12.30", "oficial": null}
+{"banco_id": "bcp", "banco": "Banco de Crédito (BCP)", "consultado": "2026-12-12T00:02:46-04:00", "origen": "automatico", "compra": "11.50", "venta": "12.30", "oficial": null}
