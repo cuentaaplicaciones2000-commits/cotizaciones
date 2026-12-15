@@ -274,3 +274,4 @@
 {"banco_id": "bancosol", "banco": "BancoSol", "consultado": "2026-12-13T04:31:43-04:00", "origen": "automatico", "compra": "10.80", "venta": "12.25", "oficial": "12.00"}
 {"banco_id": "bancosol", "banco": "BancoSol", "consultado": "2026-12-13T20:08:13-04:00", "origen": "automatico", "compra": "10.80", "venta": "12.25", "oficial": "12.00"}
 {"banco_id": "bancosol", "banco": "BancoSol", "consultado": "2026-12-14T10:49:07-04:00", "origen": "automatico", "compra": "10.72", "venta": "12.16", "oficial": "11.91"}
+{"banco_id": "bancosol", "banco": "BancoSol", "consultado": "2026-12-15T07:57:55-04:00", "origen": "automatico", "compra": "10.72", "venta": "12.16", "oficial": "11.91"}
