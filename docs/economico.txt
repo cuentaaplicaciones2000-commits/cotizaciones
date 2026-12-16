@@ -2,5 +2,5 @@ banco=Banco Económico
 compra=10.83
 venta=12.13
 oficial=11.83
-actualizado=2026-12-16 01:53:22 (hora Bolivia)
+actualizado=2026-12-16 13:00:03 (hora Bolivia)
 origen=automatico
