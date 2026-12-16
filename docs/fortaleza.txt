@@ -1,6 +1,6 @@
 banco=Banco Fortaleza
-compra=11.61
-venta=12.21
-oficial=11.91
-actualizado=2026-12-12 16:03:34 (hora Bolivia)
+compra=11.57
+venta=12.17
+oficial=11.87
+actualizado=2026-12-16 01:55:37 (hora Bolivia)
 origen=automatico
