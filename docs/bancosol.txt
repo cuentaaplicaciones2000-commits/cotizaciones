@@ -2,5 +2,5 @@ banco=BancoSol
 compra=10.57
 venta=11.99
 oficial=11.74
-actualizado=2026-12-19 14:18:28 (hora Bolivia)
+actualizado=2026-12-19 17:39:29 (hora Bolivia)
 origen=automatico
