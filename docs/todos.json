@@ -1,6 +1,6 @@
 {
   "bancomunidad": {
-    "actualizado": "2027-01-01 05:37:27 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:06:15 (hora Bolivia)",
     "banco": "Bancomunidad",
     "compra": "11.50",
     "oficial": "11.90",
@@ -8,7 +8,7 @@
     "venta": "12.15"
   },
   "bancosol": {
-    "actualizado": "2027-01-01 05:34:20 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:03:08 (hora Bolivia)",
     "banco": "BancoSol",
     "compra": "10.67",
     "oficial": "11.86",
@@ -16,13 +16,13 @@
     "venta": "12.21"
   },
   "bcb": {
-    "actualizado": "2027-01-01 05:33:40 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:02:26 (hora Bolivia)",
     "banco": "Banco Central de Bolivia",
     "oficial": "11.90",
     "origen": "automatico"
   },
   "bcp": {
-    "actualizado": "2027-01-01 05:33:50 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:02:37 (hora Bolivia)",
     "banco": "Banco de Crédito (BCP)",
     "compra": "11.40",
     "origen": "automatico",
@@ -36,7 +36,7 @@
     "venta": "12.14"
   },
   "bmsc": {
-    "actualizado": "2027-01-01 05:34:07 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:02:55 (hora Bolivia)",
     "banco": "Banco Mercantil Santa Cruz",
     "compra": "10.89",
     "oficial": "11.90",
@@ -44,7 +44,7 @@
     "venta": "12.20"
   },
   "bnb": {
-    "actualizado": "2027-01-01 05:33:58 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:02:46 (hora Bolivia)",
     "banco": "Banco Nacional de Bolivia",
     "compra": "11.10",
     "oficial": "11.90",
@@ -52,15 +52,15 @@
     "venta": "12.20"
   },
   "ecofuturo": {
-    "actualizado": "2027-01-01 05:37:10 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:05:58 (hora Bolivia)",
     "banco": "Banco Ecofuturo",
-    "compra": "10.86",
-    "oficial": "11.86",
+    "compra": "10.90",
+    "oficial": "11.90",
     "origen": "automatico",
-    "venta": "12.26"
+    "venta": "12.30"
   },
   "economico": {
-    "actualizado": "2027-01-01 05:34:20 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:03:07 (hora Bolivia)",
     "banco": "Banco Económico",
     "compra": "10.90",
     "oficial": "11.90",
@@ -68,7 +68,7 @@
     "venta": "12.20"
   },
   "fie": {
-    "actualizado": "2027-01-01 05:37:25 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:06:12 (hora Bolivia)",
     "banco": "Banco FIE",
     "compra": "10.90",
     "oficial": "11.90",
@@ -84,7 +84,7 @@
     "venta": "12.16"
   },
   "ganadero": {
-    "actualizado": "2027-01-01 05:34:14 (hora Bolivia)",
+    "actualizado": "2027-01-01 14:03:01 (hora Bolivia)",
     "banco": "Banco Ganadero",
     "compra": "10.90",
     "origen": "automatico"
