@@ -2,5 +2,5 @@ banco=Banco Ecofuturo
 compra=10.86
 venta=12.26
 oficial=11.86
-actualizado=2026-12-31 21:36:56 (hora Bolivia)
+actualizado=2027-01-01 05:37:10 (hora Bolivia)
 origen=automatico
