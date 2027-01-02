@@ -339,3 +339,4 @@
 {"banco_id": "ganadero", "banco": "Banco Ganadero", "consultado": "2027-01-01T14:03:01-04:00", "origen": "automatico", "compra": "10.90", "venta": null, "oficial": null}
 {"banco_id": "ganadero", "banco": "Banco Ganadero", "consultado": "2027-01-01T20:00:31-04:00", "origen": "automatico", "compra": "10.90", "venta": null, "oficial": null}
 {"banco_id": "ganadero", "banco": "Banco Ganadero", "consultado": "2027-01-02T01:55:06-04:00", "origen": "automatico", "compra": "10.90", "venta": null, "oficial": null}
+{"banco_id": "ganadero", "banco": "Banco Ganadero", "consultado": "2027-01-02T09:25:33-04:00", "origen": "automatico", "compra": "10.90", "venta": null, "oficial": null}
