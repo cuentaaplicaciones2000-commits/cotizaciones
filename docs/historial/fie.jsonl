@@ -275,3 +275,4 @@
 {"banco_id": "fie", "banco": "Banco FIE", "consultado": "2027-01-01T05:37:25-04:00", "origen": "automatico", "compra": "10.90", "venta": "12.25", "oficial": "11.90"}
 {"banco_id": "fie", "banco": "Banco FIE", "consultado": "2027-01-01T14:06:12-04:00", "origen": "automatico", "compra": "10.90", "venta": "12.25", "oficial": "11.90"}
 {"banco_id": "fie", "banco": "Banco FIE", "consultado": "2027-01-01T20:03:49-04:00", "origen": "automatico", "compra": "10.90", "venta": "12.25", "oficial": "11.90"}
+{"banco_id": "fie", "banco": "Banco FIE", "consultado": "2027-01-02T01:58:06-04:00", "origen": "automatico", "compra": "10.90", "venta": "12.25", "oficial": "11.90"}
